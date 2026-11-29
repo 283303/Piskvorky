@@ -1,0 +1,15 @@
+# Visual Studio & CMake build artifacts
+.vs/
+out/
+build/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.user
+*.suo
+
+# Runtime game data files
+hraci.txt
+hrac_sp.txt
+leaderboard.txt
